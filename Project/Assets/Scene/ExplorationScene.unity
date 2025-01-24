@@ -9774,8 +9774,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Use the Up Arrow key to move the disclaimer text up, and the Down Arrow
-    key to move it down
+  m_Text: Use the Up and Down Arrow key to move Camera(Click on Center to start),
+    Press planets!
 --- !u!222 &1997243554
 CanvasRenderer:
   m_ObjectHideFlags: 0
