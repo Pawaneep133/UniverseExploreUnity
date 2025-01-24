@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scene/MainMenuScene.unity
+    guid: fc634c3ac01fb49968eba999c2f45a38
+  - enabled: 1
+    path: Assets/Scene/ExplorationScene.unity
+    guid: b7eb8212385e14b05a26377f8bf7dbfe
+  - enabled: 1
+    path: Assets/Scene/Jupiter.unity
+    guid: 5dfd2ca69f2ac441eb66d868fec76265
+  - enabled: 1
+    path: Assets/Scene/MoonScene.unity
+    guid: a18791e397e1e4752b7bb6446c9cf373
+  - enabled: 1
+    path: Assets/Scene/Marsscene.unity
+    guid: 9d76f683130554e0383e29587eba5da9
+  - enabled: 1
+    path: Assets/Scene/Saturn.unity
+    guid: 2052a4747ecfb417f9d3d20c0dca9e54
+  - enabled: 1
+    path: Assets/Scene/Uranus.unity
+    guid: f745cd0a8972a42ccaeb5394d16959cc
+  - enabled: 1
+    path: Assets/Scene/Venus.unity
+    guid: 616e9fc152bfd466fa30bb664a05500d
+  - enabled: 1
+    path: Assets/Scene/Earthscene.unity
+    guid: 1f47bb8ebe6944b1aa869f9968fbe82b
+  m_configObjects: {}
