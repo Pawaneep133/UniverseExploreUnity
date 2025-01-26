@@ -6,14 +6,14 @@
 },
 
 "traceEvents":[
-{ "pid": 56184, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "Unity" } },
-{ "pid": 56184, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-100" } },
-{ "pid": 56184, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
-{ "pid": 56184, "tid": 1, "ts": 1737586485807781, "dur": 1424109, "ph": "X", "name": "Build player", "args": {} },
-{ "pid": 56184, "tid": 1, "ts": 1737586485808880, "dur": 5816, "ph": "X", "name": "Preprocess Player", "args": {} },
-{ "pid": 56184, "tid": 1, "ts": 1737586487232240, "dur": 4, "ph": "X", "name": "ChromeTraceHeader", "args": {} },
-{ "pid": 56184, "tid": 1, "ts": 1737586487232253, "dur": 5, "ph": "X", "name": "", "args": {} },
-{ "pid": 56184, "tid": 1, "ts": 1737586487232245, "dur": 36, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+{ "pid": 38343, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "Unity" } },
+{ "pid": 38343, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-100" } },
+{ "pid": 38343, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 38343, "tid": 1, "ts": 1737750061906964, "dur": 1516653, "ph": "X", "name": "Build player", "args": {} },
+{ "pid": 38343, "tid": 1, "ts": 1737750061908232, "dur": 35275, "ph": "X", "name": "Preprocess Player", "args": {} },
+{ "pid": 38343, "tid": 1, "ts": 1737750063425927, "dur": 634, "ph": "X", "name": "ChromeTraceHeader", "args": {} },
+{ "pid": 38343, "tid": 1, "ts": 1737750063429614, "dur": 745, "ph": "X", "name": "", "args": {} },
+{ "pid": 38343, "tid": 1, "ts": 1737750063428636, "dur": 2693, "ph": "X", "name": "Write chrome-trace events", "args": {} },
 {}
 
 ]
